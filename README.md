@@ -3,6 +3,10 @@
 ## Project Overview
 An interactive Excel dashboard developed to analyze sales performance, profitability, regional trends, and product category performance.
 
+## Dashboard Preview
+
+![Sales Performance Dashboard](Sales_Dashboard.png)
+
 ## Business Problem
 Management needs a centralized dashboard to monitor sales KPIs and identify business performance trends.
 

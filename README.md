@@ -56,5 +56,5 @@ The dataset is fictional and created for portfolio demonstration.
 - README.md
 
 ## Author
-Vaibhav Bhardwaj
+Kumar Vaibhav
 Business Analytics Portfolio Project
